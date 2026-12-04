@@ -32,7 +32,7 @@
 <div align="center">
 
 ```
-████████████░░░░░░░░░░░ 60% → Sistema PLD para SOFOMs
+████████████░░░░░░░░░░░ 60% → Sistema de biblioteca musical
 ```
 
 **Java · Spring Boot · PostgreSQL · React · Docker**
