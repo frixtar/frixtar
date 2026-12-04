@@ -3,12 +3,7 @@
 # FRIXTAR
 
 <svg width="400" height="60" viewBox="0 0 400 60" xmlns="http://www.w3.org/2000/svg">
-  <style>
-    @keyframes wave { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-10px); } }
-    .wave { animation: wave 0.6s infinite; }
-    @keyframes glow { 0%, 100% { opacity: 0.5; } 50% { opacity: 1; } }
-    .glow { animation: glow 2s infinite; }
-  </style>
+  
   
   <text x="200" y="35" font-size="24" font-weight="bold" text-anchor="middle" fill="#00E5A0">
     💻 Full-Stack Developer
